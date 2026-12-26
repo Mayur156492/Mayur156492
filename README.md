@@ -123,9 +123,11 @@ Environmental sensing, threshold-based decision logic and a wireless monitoring 
 
 ## Development activity
 
-<a href="https://github.com/Mayur156492#js-contribution-activity-description"><img src="activity.svg" width="100%" alt="GitHub contribution history and public repository statistics."></a><div align="center">
+<a href="https://github.com/Mayur156492#js-contribution-activity-description"><img src="activity.svg" width="100%" alt="GitHub contribution history and public repository statistics."></a>
 
-<a href="https://github.com/Mayur156492?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Mayur156492&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0A0B10&amp;title_color=9BC5DA&amp;icon_color=819CF5&amp;text_color=E1E9EF&amp;ring_color=9BC5DA&amp;card_width=520" alt="GitHub stats — stars, commits, pull requests, issues and contributed repositories" width="520"></a>
+<div align="center">
+
+<a href="https://github.com/Mayur156492?tab=repositories"><img src="stats.svg" alt="GitHub stats — stars, commits, pull requests, issues and contributed repositories" width="520"></a>
 
 </div>
 
